@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <title>Frontend Mentor | News homepage</title>
+</head>
+
+<body>
+  <header class="header">
+    <img src="./assets/images/logo.svg" alt="Logo" class="header__logo">
+    <button class="header__button" type="button" aria-expanded="false">
+      <img src="./assets/images/icon-menu.svg" alt="Menu">
+    </button>
+
+    <div class="overlay"></div>
+
+    <nav class="nav">
+      <ul class="nav__list">
+        <li class="nav__item"><a href="#">Home</a></li>
+        <li class="nav__item"><a href="#">New</a></li>
+        <li class="nav__item"><a href="#">Popular</a></li>
+        <li class="nav__item"><a href="#">Trending</a></li>
+        <li class="nav__item"><a href="#">Categories</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="grid-container">
+    <section class="news">
+      <picture class="img-wrapper">
+        <source media="(min-width:768px)" srcset="./assets/images/image-web-3-desktop.jpg">
+        <img src="./assets/images/image-web-3-mobile.jpg" alt="Image Ilustration">
+      </picture>
+
+      <article class="news__article">
+        <h1 class="news__title">The Bright Future of Web 3.0?</h1>
+        <div class="text-wrapper">
+          <p>
+            We dive into the next evolution of the web that claims to put the power of the platforms back into the hands
+            of
+            the people. But is it really fulfilling its promise?
+          </p>
+          <button class="news__button">Read more</button>
+        </div class="text-wrapper">
+      </article>
+    </section>
+
+    <section class="update">
+      <h2 class="update__title">New</h2>
+
+      <article class="update__article">
+        <h3 class="update__subtitle"><a href="#">Hydrogen VS Electric Cars</a></h3>
+        <p>Will hydrogen-fueled cars ever catch up to EVs?</p>
+      </article>
+      <article class="update__article">
+        <h3 class="update__subtitle"><a href="#">The Downsides of AI Artistry</a></h3>
+        <p>What are the possible adverse effects of on-demand AI image generation?</p>
+      </article>
+      <article class="update__article">
+        <h3 class="update__subtitle"><a href="#">Is VC Funding Drying Up</a></h3>
+        <p>Private funding by VC firms is down 50% YOY. We take a look at what that means.</p>
+      </article>
+    </section>
+
+    <section class="top">
+      <article class="top__article">
+        <img src="./assets/images/image-retro-pcs.jpg" alt="Retro PCs">
+        <div class="top__wrapper">
+          <span class="top__number">01</span>
+          <h3 class="top__title">Reviving Retro PCs</h3>
+          <p>What happens when old PCs are given modern upgrades?</p>
+        </div>
+      </article>
+
+      <article class="top__article">
+        <img src="./assets/images/image-top-laptops.jpg" alt="Top Laptops">
+        <div class="top__wrapper">
+          <span class="top__number">02</span>
+          <h3 class="top__title">Top 10 Laptops of 2022</h3>
+          <p>Our best picks for various needs and budgets.</p>
+        </div>
+      </article>
+
+      <article class="top__article">
+        <img src="./assets/images/image-gaming-growth.jpg" alt="Gaming Growth">
+        <div class="top__wrapper">
+          <span class="top__number">03</span>
+          <h3 class="top__title">The Growth of Gamin</h3>
+          <p>How the pandemic has sparked fresh opportunities.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/galihlaznur">galihlaznur</a>.
+  </footer>
+</body>
+
+</html>
